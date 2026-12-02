@@ -1,5 +1,5 @@
 
-# ESCENARIO 5: Diccionario MPPT Phocos corregido
+# Diccionario de datos MPPT PHOCOS
 
 mppt_phocos = {
     "0x10": {
@@ -18,3 +18,10 @@ mppt_phocos = {
         "system_flag": False,
     },
 }
+
+for direccion, datos in mppt_phocos.items():
+    print("Registro:", direccion)
+    print("Componente:", datos["hardware_source"])
+    print("Limite seguro:", datos["max_safe_value"])
+    print("Estado:", datos["system_flag"])
+    print("------------------------------")
